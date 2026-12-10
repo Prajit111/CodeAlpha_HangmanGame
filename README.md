@@ -19,6 +19,4 @@ The program selects a word at random from a predefined list of 5 words and provi
 
 ## How to Run
 1. Clone the repository:
-   ```bash
-   git clone [https://github.com/Prajit111/CodeAlpha_HangmanGame.git](https://github.com/Prajit111/CodeAlpha_HangmanGame.git)
-   cd CodeAlpha_HangmanGame
+https://github.com/Prajit111/CodeAlpha_HangmanGame
